@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build & Runtime Artifacts
+client/dist/
+client/build/
+dist/
+*.log
+npm-debug.log*
+
+# Environment Secrets (Never commit credentials)
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+
+# Local Database Binaries & Encrypted Storage Vaults (Never push DB data to GitHub)
+server/data/
+*.wt
+mongod.lock
+server/storage/
+uploads/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

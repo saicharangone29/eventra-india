@@ -1,0 +1,18 @@
+{
+  "name": "eventra-india",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eventra India - Role-Based AI Event Management, Escrow, Vendor RFP & Manual Box-Office Platform (MERN Stack)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n \"API,WEB\" -c \"cyan,magenta\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "concurrently -n \"API,WEB\" -c \"cyan,magenta\" \"npm --prefix server start\" \"npm --prefix client run preview\"",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "test:security": "npm --prefix server run test:security",
+    "test": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

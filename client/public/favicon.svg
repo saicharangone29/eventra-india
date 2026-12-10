@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ev-fav-bg" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#032D22" />
+      <stop offset="52%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <radialGradient id="ev-fav-halo" cx="32" cy="29" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#065F46" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ev-fav-gold" x1="25" y1="20" x2="39" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#ev-fav-bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.25" stroke="#6EE7B7" stroke-opacity="0.28" stroke-width="1.5" />
+  <circle cx="32" cy="29" r="22" fill="url(#ev-fav-halo)" />
+  <!-- Proscenium Stage Canopy -->
+  <path
+    d="M15.5 24.5C21.5 16.8 42.5 16.8 48.5 24.5"
+    stroke="#FFFFFF"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+  <!-- Radiant Stage Spotlight Star -->
+  <path
+    d="M32 21L34.45 26.55L40 29L34.45 31.45L32 37L29.55 31.45L24 29L29.55 26.55L32 21Z"
+    fill="url(#ev-fav-gold)"
+  />
+  <circle cx="32" cy="29" r="1.4" fill="#FFFFFF" />
+  <!-- Amphitheater Tiered Seating Arcs -->
+  <path
+    d="M17.5 39.2C23.8 44.6 40.2 44.6 46.5 39.2"
+    stroke="#FFFFFF"
+    stroke-width="4.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M23.5 46.8C27.8 50.2 36.2 50.2 40.5 46.8"
+    stroke="#A7F3D0"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+</svg>

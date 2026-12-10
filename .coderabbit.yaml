@@ -1,0 +1,25 @@
+language: en-US
+early_access: false
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!client/dist/**"
+    - "!**/node_modules/**"
+    - "!**/package-lock.json"
+    - "!server/data/**"
+    - "!server/storage/**"
+  path_instructions:
+    - path: "server/src/**"
+      instructions: "Audit Express routes and Mongoose models for RBAC bypass, IDOR, ReDoS regex injection, timing-unsafe cryptographic comparisons, unvalidated file paths, and hardcoded secrets."
+    - path: "client/src/**"
+      instructions: "Check React components for XSS sinks, stale closures, leaked tokens or credentials, and responsive layout issues."
+chat:
+  auto_reply: true
